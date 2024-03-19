@@ -1,6 +1,7 @@
 # Variable Types
 * `String` (Text)
 * `Int` (Full Numbers)
+* `Boolean` (True or false)
 * `Double`(numbers with up to 2 Decimals)
 * `Float` (numbers with multiple Decimals)
 * `Char` (Character)
@@ -13,3 +14,10 @@ Before calling any of these methods, you need to use System.out.<method> to util
 * `printf` Outputs formatted text where you can insert variables into the text along with other formatting options, which you will learn about later.
 
 So the use of them is System.out.println("Hello World");
+
+# Math 
+* `+` (Addition)
+* `-` (Subtraction)
+* `*` (Multiplication)
+* `/` (Division)
+* `%` (Modulo: Returns true if the first number is divisible by the second without any remainder, e.g., 4 % 2 evaluates to true)
