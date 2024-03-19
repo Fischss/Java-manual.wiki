@@ -4,3 +4,10 @@
 * `Double`(numbers with up to 2 Decimals)
 * `Float` (numbers with multiple Decimals)
 
+# Print Functions
+Before calling any of these methods, you need to use System.out.<method> to utilize these functionalities (you may need to import something).
+
+* `print` Outputs plain text.
+* `println` Outputs plain text with a line break between this and the next line.
+* `printf` Outputs formatted text where you can insert variables into the text along with other formatting options, which you will learn about later.
+
