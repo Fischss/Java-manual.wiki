@@ -1,6 +1,6 @@
 # Welcome to the Java-Manuel-SEW wiki!
 
-Here you will find many core Java Coding concepts.
+Here you will find many core Java Coding concepts same as Learning the Language Java with others.
 
  In the off chance you're a beginner and learning from this
 
