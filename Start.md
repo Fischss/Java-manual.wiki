@@ -15,7 +15,7 @@ Before calling any of these methods, you need to use System.out.<method> to util
 
 So the use of them is System.out.println("Hello World");
 
-# Math 
+# Math Functions
 * `+` (Addition)
 * `-` (Subtraction)
 * `*` (Multiplication)
