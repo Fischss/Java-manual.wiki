@@ -1,1 +1,1 @@
-Writte by the Developer and Student Fisch
+Written by the Developer and Student Fisch
