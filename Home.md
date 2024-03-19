@@ -1,4 +1,3 @@
 Welcome to the Java-Manuel-SEW wiki!
-
-This Wiki is aimed to Learn Java like the HTL Traun is teaching us Studends.
+Here you will find many core Java Coding concepts.
 
