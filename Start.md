@@ -3,6 +3,7 @@
 * `Int` (Full Numbers)
 * `Double`(numbers with up to 2 Decimals)
 * `Float` (numbers with multiple Decimals)
+* `Char` (Character)
 
 # Print Functions
 Before calling any of these methods, you need to use System.out.<method> to utilize these functionalities (you may need to import something).
