@@ -10,4 +10,4 @@ Before calling any of these methods, you need to use System.out.<method> to util
 * `print` Outputs plain text.
 * `println` Outputs plain text with a line break between this and the next line.
 * `printf` Outputs formatted text where you can insert variables into the text along with other formatting options, which you will learn about later.
-
+So the use of them is System.out.println("Hello World");
