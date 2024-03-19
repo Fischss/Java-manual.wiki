@@ -1,2 +1,2 @@
 # Infos about Java
-## To get a bit of information about Java: Java is a multiplatform language that is used in many applications. It is quite old but still functions effectively. It has a strict syntax, so you need to declare variables and initialize them to assign a value.
+ To get a bit of information about Java: Java is a multiplatform language that is used in many applications. It is quite old but still functions effectively. It has a strict syntax, so you need to declare variables and initialize them to assign a value.
