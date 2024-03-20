@@ -1,3 +1,15 @@
+# Start of the Main file
+
+    public class Main {
+        public static void main(String[] args) {//This is the beginn of every file
+         //This is a comment but here in comes the Logic of the File
+         /*
+           This is a multi comment
+         */
+       }
+    }
+
+
 # Variable Types
 * `String` (Text)
 * `Int` (Full Numbers)
