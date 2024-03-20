@@ -13,7 +13,9 @@ Before calling any of these methods, you need to use System.out.<method> to util
 * `println` Outputs plain text with a line break between this and the next line.
 * `printf` Outputs formatted text where you can insert variables into the text along with other formatting options, which you will learn about later.
 
-So the use of them is System.out.println("Hello World");
+So the use of them is:
+
+    System.out.println("Hello World");
 
 # Math Functions
 * `+` (Addition)
@@ -29,3 +31,9 @@ if statements have about 3 parts
 * `else if`
 
 When used in a conditional statement, it evaluates the value within the parentheses to determine if it's true or false, essentially functioning as a boolean.
+
+U can use them like this:
+
+    if(2 == 2){
+        System.out.println("True);
+    }
