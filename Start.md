@@ -26,8 +26,12 @@ Before calling any of these methods, you need to use System.out.<method> to util
 * `printf` Outputs formatted text where you can insert variables into the text along with other formatting options, which you will learn about later.
 
 So the use of them is:
-
-    System.out.println("Hello World");
+	
+    public class Main {
+	    public static void main(String[] args) {
+		    System.out.println("Hello World");
+	    }
+    }
 
 # Math Functions
 * `+` (Addition)
@@ -46,9 +50,13 @@ When used in a conditional statement, it evaluates the value within the parenthe
 
 U can use them like this:
 
-    if(2 == 2){
-        System.out.println("True);
-    }
+	public class Main {
+	    public static void main(String[] args) {
+	        if(2 == 2){
+		    System.out.println("True);
+	        }
+	    }
+	}
 
 # Switch/-Case statements
 The switch statement functions similarly to if statements. If the number or string matches the one specified in a case, the switch statement will execute the corresponding code.
@@ -62,22 +70,24 @@ U need to break the cases to use others
 U can use them like this:
 
 
-    switch(x){
-
-	case (x == null):
-		System.out.println("The number doesnt have a value");
-	break;
-	case 1:
-		System.out.println("The number is 1");
-	break;
-	case 2:
-		System.out.println("The number is 2");
-	break;
-	case 3:
-		System.out.println("The number is 3");
-	break;
-	default:
-		System.out.println("Please give the x a value ");
-	break;
-
+	public class Main {
+		public static void main(String[] args) {
+		    switch(x){
+			case (x == null):
+				System.out.println("The number doesnt have a value");
+			break;
+			case 1:
+				System.out.println("The number is 1");
+			break;
+			case 2:
+				System.out.println("The number is 2");
+			break;
+			case 3:
+				System.out.println("The number is 3");
+			break;
+			default:
+				System.out.println("Please give the x a value ");
+			break;
+			}
+		}
 	}
