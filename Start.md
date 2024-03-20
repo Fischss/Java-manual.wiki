@@ -44,25 +44,28 @@ The switch statement functions similarly to if statements. If the number or stri
 * `switch`
 * `case`
 * `default`
+
 U need to break the cases to use others
+
 U can use them like this:
 
-    switch(x){
-         case (x == null):
-             System.out.println("The number doesnt have a value");
-         break;
-         case 1:
-             System.out.println("The number is 1");
-         break;
-         case 2:
-             System.out.println("The number is 2");
-         break;
-         case 3:
-             System.out.println("The number is 3");
-         break;
-         default:
-             System.out.println("Please give");
-         break;
-    }
- 
 
+    switch(x){
+
+	case (x == null):
+		System.out.println("The number doesnt have a value");
+	break;
+	case 1:
+		System.out.println("The number is 1");
+	break;
+	case 2:
+		System.out.println("The number is 2");
+	break;
+	case 3:
+		System.out.println("The number is 3");
+	break;
+	default:
+		System.out.println("Please give the x a value ");
+	break;
+
+	}
