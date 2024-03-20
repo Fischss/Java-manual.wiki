@@ -21,3 +21,11 @@ So the use of them is System.out.println("Hello World");
 * `*` (Multiplication)
 * `/` (Division)
 * `%` (Modulo: Returns true if the first number is divisible by the second without any remainder, e.g., 4 % 2 evaluates to true)
+
+# If statements
+if statements have about 3 parts 
+* `if`
+* `else`
+* `else if`
+
+When used in a conditional statement, it evaluates the value within the parentheses to determine if it's true or false, essentially functioning as a boolean.
